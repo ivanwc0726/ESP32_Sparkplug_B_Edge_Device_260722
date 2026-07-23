@@ -1,0 +1,1 @@
+# ESP32_Sparkplug_B_Edge_Device_260722
